@@ -961,7 +961,7 @@ struct LocationSimulationView: View {
             return "Arrivé. Position maintenue."
         }
         if isRouteRunning {
-            return "Trajet en cours."
+            return "Trajet en cours • \(Int(simulationSession.routeProgress * 100)) %"
         }
         if isLoadingRoute {
             return "Calcul du trajet…"

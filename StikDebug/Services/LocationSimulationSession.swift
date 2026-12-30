@@ -16,7 +16,7 @@ final class LocationSimulationSession: ObservableObject {
     private var routeID: UUID?
     private var resumeRoute: CheckedContinuation<Bool, Never>?
     private var isPaused = false
-    private var routeProgress = 0.0
+    @Published private(set) var routeProgress = 0.0
     private var routeMetrics: KeepAliveActivityAttributes.RouteMetrics?
     private var activity: KeepAliveLiveActivity.Session?
     private var lastRouteActivityUpdate = ContinuousClock.now
